@@ -28,5 +28,8 @@ Finding out the IP address of your webserver
                 "IPAddress": "",
                         "IPAddress": "172.18.0.4",
 
-Now point your browser to 
-----Work in Progress--will complete soon
+Now point your browser to `http://172.18.0.4/setup/index.php`
+
+You have got phpMyAdmin working for you.
+
+You can change the msql root password by editing the [docker-compose.yml](https://github.com/sgeorge/docker-compose-files/blob/master/alpine/nginx-php7-fpm-mariadb/docker-compose.yml) file
