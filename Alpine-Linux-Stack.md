@@ -1,0 +1,1 @@
+[[NGINX, PHP7-FPM, MariaDB]]
