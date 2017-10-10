@@ -8,5 +8,25 @@ phpMyAdmin is available at
 
 `https://www.phpmyadmin.net/downloads/`
 
+Now inside the cloned repository directory `~/docker-compose-files/alpine/nginx-php7-fpm-mariadb` type
+
+`$ docker-compose up`
+
+You will get a lot of messages about the status of your stack.
+
+Finding out the IP address of your webserver
+
+    siju@vms-1:~$ sudo docker ps
+    CONTAINER ID        IMAGE                      COMMAND                  
+    bd33b21b3d05        nginxphp7fpmmariadb_web    "/usr/sbin/run_par..." 
+    a70d0c0be9c9        nginxphp7fpmmariadb_php    "/usr/sbin/php-fpm7"  
+    b488161eef3b        broadtech/alpine-mariadb   "/usr/sbin/run_par..."
 
 
+    siju@vms-1:~$ sudo docker inspect bd33b21b3d05 |grep IPAddress
+                "SecondaryIPAddresses": null,
+                "IPAddress": "",
+                        "IPAddress": "172.18.0.4",
+
+Now point your browser to 
+----Work in Progress--will complete soon
